@@ -1,0 +1,113 @@
+body{
+    background-color: aqua;
+}
+.i{
+    position: relative;
+    left: 900px;
+    top: 120px;
+    border-radius: 10px;
+    background-color: white;
+height: 260px;
+width: 230px;
+border: 3px solid black;
+padding: 10px;
+}
+.d{
+
+    position: absolute;
+    left: 10px;
+    top: 70px;
+display: block;
+margin-bottom: 10px;
+ height: 40px;
+width: 220px;
+}
+
+  .e{
+     position: absolute;
+     left: 10px;
+     top: 10px;
+display: block;
+margin-bottom: 10px;
+ height: 40px;
+width: 220px;
+}
+  
+
+.c{
+     position: absolute;
+     left: 13px;
+     top: 120px;
+    margin-top: 10px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    height: 40px;
+width: 220px;
+font-weight: bolder;
+background-color: rgb(6, 72, 238);
+}
+.f{
+ position: absolute;
+ 
+
+     left: 20px;
+     top: 170px;
+margin-top: 10px;
+margin-left: 50px;
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+.g{
+ position: absolute;
+     left: 70px;
+     top: 170px;
+margin-top: 10px;
+margin-left: 50px;
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+.b{
+ position: absolute;
+ left: 10px;
+ top: 210px;
+    margin-left: 25px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    height: 40px;
+width: 180px;
+font-weight: bolder;
+background-color: green;
+}
+.h{
+position: relative;
+top: 0px;
+left: 0px;
+}
+.h h1{
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    color: blue;
+    margin-left: 100px;
+    margin-top: 0px;
+}
+.h h4{
+   
+    position: absolute;
+     top: 35px;
+    left: 100px;
+     margin-left: 100px;
+     margin-top: 0px;
+}
+.h p{
+    
+    position: absolute;
+     top: 150px;
+    left: 100px;
+     margin-left: 780px;
+     margin-top: 0px;
+}
